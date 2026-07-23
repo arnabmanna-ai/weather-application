@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Weather Intelligence application featuring 7-day forecasts, temperature visualizations, and weather-driven activity recommendations powered by Open-Meteo APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
